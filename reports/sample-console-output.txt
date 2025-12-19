@@ -1,0 +1,2 @@
+Sample console output placeholder
+(UI and API tests run would print logs here)

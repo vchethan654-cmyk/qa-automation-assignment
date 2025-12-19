@@ -1,0 +1,14 @@
+[
+  {
+    "name": "login-success",
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected": "secure"
+  },
+  {
+    "name": "login-failure-wrong-password",
+    "username": "tomsmith",
+    "password": "wrongpass",
+    "expected": "Your password is invalid!"
+  }
+]
